@@ -26,3 +26,6 @@ storage/framework/testing
 # Development-only.
 tests
 phpunit.xml
+
+# The Firebase version of the app is deployed separately.
+web
